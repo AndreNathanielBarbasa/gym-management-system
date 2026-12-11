@@ -1,0 +1,39 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# .NET generated files
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Node.js dependencies
+**/node_modules/
+
+# Frontend build output
+**/dist/
+**/coverage/
+
+# Vercel local configuration
+.vercel/
+
+# IDE and editor files
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local ASP.NET Core configuration
+**/appsettings.Development.json
